@@ -1,0 +1,33 @@
+{
+   "action": {
+      "default_title": "WA Group Finder"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "js": [ "content.js" ],
+      "matches": [ "https://*.google.com/*" ]
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self'; object-src 'self'"
+   },
+   "default_locale": "en",
+   "description": "__MSG_appDesc__",
+   "host_permissions": [ "https://api.gumroad.com/*" ],
+   "icons": {
+      "128": "img/icon128.png",
+      "16": "img/icon16.jpg",
+      "48": "img/icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmPR4gQYXoDzdaceRFrkH951rR3HTaoRiaRiFDpsX16YNHNwKWfeWcWvOLyVVysQsHNdcw90GWbWxOsLg9cwWE/VJHk6wKaa05Ch47zRqLcc/JlCs1IfRHPC4EnD/y+o2zTsS9+uZxWEqqJRbpb2HuqZnS990a4OzWb802ekONCZ26P232fO9CwAAjE5ASUe87WIdOL/efc0lWwgrNuzxUFUoeFdM15njbGgL4rc0krW2n4j9W9E+ROGZ8FbtZhna9pXuTHtHlZ/DNTf/psigfngUBoL4/fUP8EiudHCHkqhg10D9ttpOQUyGYMeRonpltECipbJps+XnDJStvhQhIQIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_appName__",
+   "permissions": [ "storage", "scripting", "tabs", "clipboardWrite", "notifications", "sidePanel" ],
+   "runtime_host_permissions": [ "https://rovelin.com/*" ],
+   "side_panel": {
+      "default_path": "sidepanel.html"
+   },
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.1.2"
+}
